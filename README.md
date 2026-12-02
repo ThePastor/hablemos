@@ -2,7 +2,7 @@
 
 Learn **Spanish** from the first word to reading García Márquez in the original — six levels, a verb trainer, six games and a house full of companions you raise as you go. It installs to a phone and works with no connection.
 
-**Live app:** https://thepastor.github.io/hablemos/
+**Live app:** https://altamar.studio/hablemos/
 
 ---
 
@@ -38,7 +38,7 @@ With one, what leaves your device is: your first name, an identifier derived fro
 
 One self-contained `index.html` — no build step to serve it, no dependencies to install, and no network calls except the web fonts and the progress sync. The companions and icons are inline SVG drawn for this app. A service worker keeps the last good copy of the page, so a new version going up never leaves you looking at an error.
 
-Hablemos and **[Vamos](https://thepastor.github.io/vamos/)** are the same engine with different brand files — Vamos is the neutral build, and it teaches French and Japanese as well.
+Hablemos and **[Vamos](https://altamar.studio/vamos/)** are the same engine with different brand files — Vamos is the neutral build, and it teaches French and Japanese as well.
 
 Built by **Johnson[X] Labs**. The version and build date sit in the footer of every page, next to *What changed*.
 
